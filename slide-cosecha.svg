@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+  <defs>
+    <linearGradient id="gAndes" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14332a"/>
+      <stop offset="50%" stop-color="#1d241e"/>
+      <stop offset="100%" stop-color="#161311"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="520" fill="url(#gAndes)"/>
+  <polygon points="120,300 310,120 490,300" fill="#1b3a2f" opacity="0.75"/>
+  <polygon points="340,300 560,95 780,300" fill="#0f2922" stroke="#34d399" stroke-width="2"/>
+  <circle cx="560" cy="95" r="10" fill="#e35d1c"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+  <defs>
+    <linearGradient id="gEmerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b3b2d"/>
+      <stop offset="55%" stop-color="#0f2922"/>
+      <stop offset="100%" stop-color="#171b19"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="520" fill="url(#gEmerald)"/>
+  <g stroke="#2dd4bf" stroke-width="2.5" opacity="0.65">
+    <line x1="250" y1="190" x2="450" y2="165"/>
+    <line x1="450" y1="165" x2="650" y2="195"/>
+  </g>
+  <circle cx="250" cy="190" r="56" fill="#0d3328" stroke="#2dd4bf" stroke-width="2.5"/>
+  <circle cx="450" cy="165" r="64" fill="#0d3328" stroke="#2dd4bf" stroke-width="2.5"/>
+  <circle cx="450" cy="165" r="24" fill="#2dd4bf"/>
+  <circle cx="650" cy="195" r="56" fill="#0d3328" stroke="#2dd4bf" stroke-width="2.5"/>
+</svg>

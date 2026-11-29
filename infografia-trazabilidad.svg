@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340">
+  <rect width="960" height="340" rx="18" fill="#201c19" stroke="#332c27" stroke-width="2"/>
+  <text x="480" y="44" fill="#f7f3ee" font-family="Georgia, serif" font-size="21" font-weight="bold" text-anchor="middle">CADENA DE TRAZABILIDAD Y CALIDAD — YUNGASORIGIN BOLIVIA</text>
+  <!-- Etapa 1 -->
+  <rect x="35" y="80" width="200" height="215" rx="14" fill="#161311" stroke="#10b981" stroke-width="2"/>
+  <text x="135" y="114" fill="#34d399" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle">1. COSECHA EN ALTURA</text>
+  <text x="135" y="144" fill="#d6cfc7" font-family="sans-serif" font-size="12" text-anchor="middle">Caranavi &amp; Coroico</text>
+  <text x="135" y="168" fill="#d6cfc7" font-family="sans-serif" font-size="12" text-anchor="middle">1.650 – 2.050 m s. n. m.</text>
+  <text x="135" y="192" fill="#d6cfc7" font-family="sans-serif" font-size="12" text-anchor="middle">Recolección manual 100%</text>
+  <rect x="75" y="225" width="120" height="34" rx="8" fill="#0e382b"/>
+  <text x="135" y="247" fill="#34d399" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Cereza Roja</text>
+  <path d="M242 188 H263" stroke="#e35d1c" stroke-width="3"/>
+  <!-- Etapa 2 -->
+  <rect x="268" y="80" width="200" height="215" rx="14" fill="#161311" stroke="#e35d1c" stroke-width="2"/>
+  <text x="368" y="114" fill="#e35d1c" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle">2. BENEFICIO CONTROLADO</text>
+  <text x="368" y="144" fill="#d6cfc7" font-family="sans-serif" font-size="12" text-anchor="middle">Lavado, Honey y Natural</text>
+  <text x="368" y="168" fill="#d6cfc7" font-family="sans-serif" font-size="12" text-anchor="middle">Secado en camas africanas</text>
+  <text x="368" y="192" fill="#d6cfc7" font-family="sans-serif" font-size="12" text-anchor="middle">Humedad estable al 10.8%</text>
+  <rect x="308" y="225" width="120" height="34" rx="8" fill="#3a2012"/>
+  <text x="368" y="247" fill="#f59e0b" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Puntaje SCA +86</text>
+  <path d="M475 188 H496" stroke="#e35d1c" stroke-width="3"/>
+  <!-- Etapa 3 -->
+  <rect x="501" y="80" width="200" height="215" rx="14" fill="#161311" stroke="#f59e0b" stroke-width="2"/>
+  <text x="601" y="114" fill="#f59e0b" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle">3. TUESTE DE PRECISIÓN</text>
+  <text x="601" y="144" fill="#d6cfc7" font-family="sans-serif" font-size="12" text-anchor="middle">Curvas perfiladas en La Paz</text>
+  <text x="601" y="168" fill="#d6cfc7" font-family="sans-serif" font-size="12" text-anchor="middle">Lotes pequeños bajo pedido</text>
+  <text x="601" y="192" fill="#d6cfc7" font-family="sans-serif" font-size="12" text-anchor="middle">Válvula desgasificadora</text>
+  <rect x="541" y="225" width="120" height="34" rx="8" fill="#e35d1c"/>
+  <text x="601" y="247" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Frescura Total</text>
+  <path d="M708 188 H729" stroke="#e35d1c" stroke-width="3"/>
+  <!-- Etapa 4 -->
+  <rect x="734" y="80" width="191" height="215" rx="14" fill="#161311" stroke="#2dd4bf" stroke-width="2"/>
+  <text x="830" y="114" fill="#2dd4bf" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle">4. COMERCIO DIRECTO</text>
+  <text x="830" y="144" fill="#d6cfc7" font-family="sans-serif" font-size="12" text-anchor="middle">Ficha QR por micro-lote</text>
+  <text x="830" y="168" fill="#d6cfc7" font-family="sans-serif" font-size="12" text-anchor="middle">Pago justo auditado</text>
+  <text x="830" y="192" fill="#d6cfc7" font-family="sans-serif" font-size="12" text-anchor="middle">Entrega nacional y global</text>
+  <rect x="770" y="225" width="120" height="34" rx="8" fill="#0e382b"/>
+  <text x="830" y="247" fill="#2dd4bf" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">100% Trazable</text>
+</svg>

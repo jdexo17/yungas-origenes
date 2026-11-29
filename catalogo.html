@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo de micro-lotes de café de especialidad y cotizador de pedidos">
+  <meta name="author" content="Juan Mauricio Laura Ichuta">
+  <title>Catálogo | YungasOrigin</title>
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Estilos Personalizados -->
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Barra de Navegación Principal -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-yungas py-3" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 fs-4 brand-serif" href="index.html">
+          <img src="./favicon.svg" alt="Logotipo YungasOrigin" width="28" height="28">
+          <span><strong class="brand-yungas">Yungas</strong><strong class="brand-origin">Origin</strong></span>
+        </a>
+        <button class="navbar-toggler border-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#yungasNavbar" aria-controls="yungasNavbar" aria-expanded="false" aria-label="Abrir menú de navegación">
+          <span class="navbar-toggler-icon" style="filter: invert(0.85);"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="yungasNavbar">
+          <ul class="navbar-nav mx-auto align-items-lg-center gap-lg-2 mb-2 mb-lg-0">
+            
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="nosotros.html">Nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="catalogo.html" aria-current="page">Catálogo</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="recursos.html">Recursos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contacto.html">Contacto</a>
+            </li>
+          </ul>
+          <div class="d-flex align-items-center">
+            <button id="themeToggle" type="button" class="btn-theme-toggle" aria-label="Cambiar entre modo claro y oscuro">
+              <i class="bi bi-sun-fill me-1" aria-hidden="true"></i>Modo Claro
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Contenido Principal -->
+  <main id="main-content">
+    
+    <section class="py-5">
+      <div class="container">
+        <div class="text-center mb-5">
+          <p class="eyebrow-origin mb-2">COSECHA 2026 &bull; MICRO-LOTES</p>
+          <h1 class="display-5">Catálogo de Café de Especialidad</h1>
+          <p class="text-muted-yungas mx-auto" style="max-width: 680px;">
+            Filtra por proceso de beneficio o busca por notas sensoriales. Haz clic en <strong>Ver Ficha de Lote</strong> para revisar altitud, productor y métodos de preparación recomendados.
+          </p>
+        </div>
+
+        <!-- Filtros Interactivos JavaScript -->
+        <div class="row g-3 align-items-center mb-4">
+          <div class="col-12 col-lg-8">
+            <div class="d-flex flex-wrap gap-2" role="group" aria-label="Filtrar lotes por proceso">
+              <button type="button" class="btn btn-sm btn-terracotta" data-process-filter="all" aria-pressed="true">Todos los Lotes (6)</button>
+              <button type="button" class="btn btn-sm btn-outline-terracotta" data-process-filter="Lavado" aria-pressed="false">Proceso Lavado</button>
+              <button type="button" class="btn btn-sm btn-outline-terracotta" data-process-filter="Honey" aria-pressed="false">Proceso Honey</button>
+              <button type="button" class="btn btn-sm btn-outline-terracotta" data-process-filter="Natural" aria-pressed="false">Proceso Natural</button>
+            </div>
+          </div>
+          <div class="col-12 col-lg-4">
+            <label for="coffeeSearch" class="visually-hidden">Buscar varietal o nota de cata</label>
+            <div class="input-group">
+              <span class="input-group-text bg-transparent text-muted-yungas border-secondary"><i class="bi bi-search" aria-hidden="true"></i></span>
+              <input type="search" id="coffeeSearch" class="form-control" placeholder="Buscar Geisha, jazmín, cacao...">
+            </div>
+          </div>
+        </div>
+
+        <div id="emptyCatalogAlert" class="alert alert-warning d-none" role="status">
+          No encontramos micro-lotes con ese criterio. Prueba seleccionando otro proceso o limpiando el buscador.
+        </div>
+
+        <!-- 6 Tarjetas Responsivas (Cards) -->
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-12 col-md-6 col-lg-4 coffee-card-item" data-process="Lavado">
+            <article class="card surface-card h-100 overflow-hidden">
+              <img src="./Gemini_Generated_Image_6xcvgk6xcvgk6xcv(1).jpeg" class="card-img-top" alt="Bolsa de café Geisha Flor de Naranjo">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge badge-emerald">Lavado &bull; 89.25 SCA</span>
+                  <strong style="color: var(--accent-primary);">Bs 135</strong>
+                </div>
+                <h2 class="h5 card-title">Geisha Flor de Naranjo</h2>
+                <p class="card-text text-muted-yungas small flex-grow-1">
+                  Finca Villa Rosario (1.980 m). Notas de jazmín silvestre, flor de azahar, bergamota y miel de caña.
+                </p>
+                <button type="button" class="btn btn-terracotta w-100 mt-3" data-lot-id="geisha">
+                  <i class="bi bi-file-earmark-text me-1" aria-hidden="true"></i>Ver Ficha de Lote
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-12 col-md-6 col-lg-4 coffee-card-item" data-process="Honey">
+            <article class="card surface-card h-100 overflow-hidden">
+              <img src="./Gemini_Generated_Image_6xcvgk6xcvgk6xcv(2).jpeg" class="card-img-top" alt="Bolsa de café Typica Ancestral">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge bg-warning text-dark">Honey &bull; 87.50 SCA</span>
+                  <strong style="color: var(--accent-primary);">Bs 105</strong>
+                </div>
+                <h2 class="h5 card-title">Typica Ancestral Coroico</h2>
+                <p class="card-text text-muted-yungas small flex-grow-1">
+                  Finca Bella Vista (1.820 m). Perfil dulce con notas a durazno maduro, panela orgánica y almendra tostada.
+                </p>
+                <button type="button" class="btn btn-terracotta w-100 mt-3" data-lot-id="typica">
+                  <i class="bi bi-file-earmark-text me-1" aria-hidden="true"></i>Ver Ficha de Lote
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-12 col-md-6 col-lg-4 coffee-card-item" data-process="Lavado">
+            <article class="card surface-card h-100 overflow-hidden">
+              <img src="./Gemini_Generated_Image_6xcvgk6xcvgk6xcv(3).jpeg" class="card-img-top" alt="Bolsa de café Caturra Rojo Alto Lima">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge badge-emerald">Lavado &bull; 86.75 SCA</span>
+                  <strong style="color: var(--accent-primary);">Bs 92</strong>
+                </div>
+                <h2 class="h5 card-title">Caturra Rojo Alto Lima</h2>
+                <p class="card-text text-muted-yungas small flex-grow-1">
+                  Caranavi (1.750 m). Taza balanceada con acidez de mandarina dulce, caramelo toffee y cacao boliviano.
+                </p>
+                <button type="button" class="btn btn-terracotta w-100 mt-3" data-lot-id="caturra">
+                  <i class="bi bi-file-earmark-text me-1" aria-hidden="true"></i>Ver Ficha de Lote
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-12 col-md-6 col-lg-4 coffee-card-item" data-process="Natural">
+            <article class="card surface-card h-100 overflow-hidden">
+              <img src="./Gemini_Generated_Image_6xcvgk6xcvgk6xcv(4).jpeg" class="card-img-top" alt="Bolsa de café Bourbon Rosado">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge bg-danger">Natural &bull; 88.40 SCA</span>
+                  <strong style="color: var(--accent-primary);">Bs 120</strong>
+                </div>
+                <h2 class="h5 card-title">Bourbon Rosado Taipiplaya</h2>
+                <p class="card-text text-muted-yungas small flex-grow-1">
+                  Finca Sol Naciente (1.910 m). Notas vibrantes a frambuesa fresca, cacao nibs y fruta tropical madura.
+                </p>
+                <button type="button" class="btn btn-terracotta w-100 mt-3" data-lot-id="bourbon">
+                  <i class="bi bi-file-earmark-text me-1" aria-hidden="true"></i>Ver Ficha de Lote
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="col-12 col-md-6 col-lg-4 coffee-card-item" data-process="Honey">
+            <article class="card surface-card h-100 overflow-hidden">
+              <img src="./Gemini_Generated_Image_6xcvgk6xcvgk6xcv(5).jpeg" class="card-img-top" alt="Bolsa de café Java Andino">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge bg-warning text-dark">Honey &bull; 88.80 SCA</span>
+                  <strong style="color: var(--accent-primary);">Bs 128</strong>
+                </div>
+                <h2 class="h5 card-title">Java Andino Niebla Verde</h2>
+                <p class="card-text text-muted-yungas small flex-grow-1">
+                  Chulumani (2.020 m). Aromas herbales de hierba luisa, manzana roja y chocolate oscuro al 70%.
+                </p>
+                <button type="button" class="btn btn-terracotta w-100 mt-3" data-lot-id="java">
+                  <i class="bi bi-file-earmark-text me-1" aria-hidden="true"></i>Ver Ficha de Lote
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="col-12 col-md-6 col-lg-4 coffee-card-item" data-process="Natural">
+            <article class="card surface-card h-100 overflow-hidden">
+              <img src="./Gemini_Generated_Image_6xcvgk6xcvgk6xcv(6).jpeg" class="card-img-top" alt="Bolsa de café Pacamara Selección">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge bg-danger">Natural &bull; 88.10 SCA</span>
+                  <strong style="color: var(--accent-primary);">Bs 118</strong>
+                </div>
+                <h2 class="h5 card-title">Pacamara Cumbre Dorada</h2>
+                <p class="card-text text-muted-yungas small flex-grow-1">
+                  Caranavi (1.860 m). Grano gigante con notas exóticas de mango, maracuyá y avellana tostada.
+                </p>
+                <button type="button" class="btn btn-terracotta w-100 mt-3" data-lot-id="pacamara">
+                  <i class="bi bi-file-earmark-text me-1" aria-hidden="true"></i>Ver Ficha de Lote
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Cotizador Interactivo de Pedidos (#cotizador) -->
+        <aside id="cotizador" class="surface-card p-4 p-md-5 mt-5" aria-labelledby="cotizadorHeading">
+          <p class="eyebrow-origin mb-1">HERRAMIENTA INTERACTIVA</p>
+          <h2 id="cotizadorHeading" class="h3 mb-3">Cotizador de Pedidos y Suscripciones</h2>
+          <div class="row g-3 align-items-end">
+            <div class="col-12 col-md-4">
+              <label for="calcVariety" class="form-label small fw-semibold">Selecciona Micro-Lote (250g)</label>
+              <select id="calcVariety" class="form-select">
+                <option value="135">Geisha Flor de Naranjo — Bs 135</option>
+                <option value="105" selected>Typica Ancestral Coroico — Bs 105</option>
+                <option value="92">Caturra Rojo Alto Lima — Bs 92</option>
+                <option value="120">Bourbon Rosado Taipiplaya — Bs 120</option>
+                <option value="128">Java Andino Niebla Verde — Bs 128</option>
+                <option value="118">Pacamara Cumbre Dorada — Bs 118</option>
+              </select>
+            </div>
+            <div class="col-6 col-md-2">
+              <label for="calcBags" class="form-label small fw-semibold">Bolsas (250g)</label>
+              <input type="number" id="calcBags" class="form-control" min="1" max="50" value="3">
+            </div>
+            <div class="col-6 col-md-3">
+              <label for="calcGrind" class="form-label small fw-semibold">Tipo de Molienda</label>
+              <select id="calcGrind" class="form-select">
+                <option value="Grano Entero">Grano Entero</option>
+                <option value="Filtrado V60 / Chemex">Filtrado V60 / Chemex</option>
+                <option value="Espresso">Espresso</option>
+                <option value="Prensa Francesa">Prensa Francesa</option>
+              </select>
+            </div>
+            <div class="col-12 col-md-3">
+              <div class="form-check mb-2">
+                <input class="form-check-input" type="checkbox" id="calcSub">
+                <label class="form-check-label small" for="calcSub">Suscripción mensual (-8%)</label>
+              </div>
+              <button type="button" id="calcOrderBtn" class="btn btn-terracotta w-100">Calcular Total</button>
+            </div>
+          </div>
+          <div id="orderResultAlert" class="mt-3" aria-live="polite"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Modal de Detalles Ampliados (Bootstrap 5 Modal) -->
+    <div class="modal fade" id="lotDetailModal" tabindex="-1" aria-labelledby="modalLotTitle" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content modal-yungas">
+          <div class="modal-header border-secondary">
+            <div>
+              <span id="modalLotBadge" class="badge badge-emerald mb-1">Proceso</span>
+              <h2 class="modal-title h4" id="modalLotTitle">Nombre del Lote</h2>
+            </div>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar ventana"></button>
+          </div>
+          <div class="modal-body">
+            <div class="row g-4 align-items-center">
+              <div class="col-12 col-md-5">
+                <img id="modalLotImg" src="./Gemini_Generated_Image_6xcvgk6xcvgk6xcv(1).jpeg" class="img-fluid rounded-3 border border-secondary" alt="Presentación del micro-lote">
+              </div>
+              <div class="col-12 col-md-7">
+                <p class="fw-bold mb-2" style="color: var(--accent-primary);" id="modalLotMeta">Altitud y Precio</p>
+                <p class="text-muted-yungas small" id="modalLotNotes">Notas sensoriales.</p>
+                <h3 class="h6 mt-3">Especificaciones de Trazabilidad:</h3>
+                <ul id="modalLotSpecs" class="list-unstyled small text-muted-yungas mb-0"></ul>
+              </div>
+            </div>
+          </div>
+          <div class="modal-footer border-secondary">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <a id="modalLotOrderBtn" href="contacto.html" class="btn btn-terracotta">Pedir este micro-lote</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Pie de Página -->
+  <footer class="footer-yungas py-5 mt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-5">
+          <div class="d-flex align-items-center gap-2 mb-3 brand-serif fs-5">
+            <img src="./favicon.svg" alt="Isotipo YungasOrigin" width="24" height="24">
+            <span><strong class="brand-yungas">Yungas</strong><strong class="brand-origin">Origin</strong></span>
+          </div>
+          <p class="small mb-2">Tostaduría artesanal de café de especialidad y comercio directo con familias caficultoras de Caranavi y Coroico, Bolivia.</p>
+          <p class="small mb-0"><i class="bi bi-envelope-at me-2" aria-hidden="true"></i>juanmauriciolauraichuta@gmail.com</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <h6 class="text-uppercase fw-bold small mb-3" style="color: var(--text-main);">Explorar</h6>
+          <ul class="list-unstyled small d-grid gap-2">
+            <li><a href="index.html" class="text-decoration-none text-muted-yungas">Inicio</a></li>
+            <li><a href="nosotros.html" class="text-decoration-none text-muted-yungas">Nosotros</a></li>
+            <li><a href="catalogo.html" class="text-decoration-none text-muted-yungas">Catálogo de Micro-Lotes</a></li>
+            <li><a href="recursos.html" class="text-decoration-none text-muted-yungas">Recursos y Trazabilidad</a></li>
+            <li><a href="contacto.html" class="text-decoration-none text-muted-yungas">Contacto y Pedidos</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <h6 class="text-uppercase fw-bold small mb-3" style="color: var(--text-main);">Desarrollo Web Integral</h6>
+          <p class="small mb-2">Proyecto desarrollado por <strong>Juan Mauricio Laura Ichuta</strong> — Informática (UMSA).</p>
+          <div class="d-flex gap-3 fs-5">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="text-muted-yungas"><i class="bi bi-github"></i></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="text-muted-yungas"><i class="bi bi-instagram"></i></a>
+            <a href="mailto:juanmauriciolauraichuta@gmail.com" aria-label="Correo electrónico" class="text-muted-yungas"><i class="bi bi-envelope-fill"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="my-4" style="border-color: var(--border-subtle);">
+      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center small gap-2">
+        <span>&copy; 2026 YungasOrigin · Café de Especialidad de Bolivia.</span>
+        <span>HTML5 Semántico · CSS3 · Bootstrap 5 · JavaScript</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <!-- Scripts Personalizados -->
+  <script src="./script.js"></script>
+</body>
+</html>
